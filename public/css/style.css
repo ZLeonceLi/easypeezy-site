@@ -349,3 +349,8 @@ h1,h2,h3,h4{font-family:var(--serif);line-height:1.05;font-weight:700;letter-spa
   .reveal{opacity:1;transform:none}
   .ticker__track{animation:none}
 }
+
+/* Information RGPD et vidéos chargées au clic */
+.drops-widget__privacy{margin-top:.6rem;max-width:320px;font-size:.72rem;line-height:1.45;color:var(--muted)}
+.drops-widget__privacy a{color:inherit;text-decoration:underline}
+.social__video-ph a{color:#fff;text-decoration:underline;font-size:.85rem}

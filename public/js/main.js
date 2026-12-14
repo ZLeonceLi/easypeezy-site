@@ -140,3 +140,15 @@ form.addEventListener('submit', async (e) => {
     mailtoFallback(f);
   }
 });
+
+// ===== Vidéos Instagram : rien n'est chargé avant le clic (cookies tiers) =====
+document.querySelectorAll('[data-video-load]').forEach((button) => {
+  button.addEventListener('click', () => {
+    const box = button.closest('[data-video]');
+    const frame = document.createElement('iframe');
+    frame.src = box.dataset.video;
+    frame.title = box.dataset.title;
+    frame.allowFullscreen = true;
+    box.replaceChildren(frame);
+  });
+});
